@@ -1,0 +1,1 @@
+export {domify as vanize} from 'zikofy/vue'
