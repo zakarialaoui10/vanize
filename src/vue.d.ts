@@ -1,1 +1,1 @@
-export type {domify as vanize} from 'zikofy/preact'
+export type {domify as vanize} from 'zikofy/vue'

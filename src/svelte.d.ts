@@ -1,0 +1,1 @@
+export type {domify as vanize} from 'zikofy/svelte'
