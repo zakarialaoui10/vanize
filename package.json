@@ -1,0 +1,33 @@
+{
+  "name": "vanize",
+  "version": "0.1.0",
+  "description": "turns foreign components into native VanJS components",
+  "keywords": [
+    "vanjs"
+  ],
+  "exports": {
+    "./*": {
+      "import": "./*.js",
+      "types": "./*.d.ts"
+    }
+  },
+  "homepage": "https://github.com/zakarialaoui10/vanize#readme",
+  "bugs": {
+    "url": "https://github.com/zakarialaoui10/vanize/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zakarialaoui10/vanize.git"
+  },
+  "license": "MIT",
+  "author": "zakaria elalaoui",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ziko": "^0.57.1",
+    "zikofy": "^0.5.1"
+  }
+}
