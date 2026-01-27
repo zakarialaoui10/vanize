@@ -1,1 +1,6 @@
-export type {domify as vanize} from 'zikofy/svelte'
+
+export declare function vanize(
+  Component: any,
+  props?: P
+): HTMLElement | HTMLElement[];
+

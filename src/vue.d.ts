@@ -1,1 +1,6 @@
-export type {domify as vanize} from 'zikofy/vue'
+import { Component, VNode } from "vue";
+
+export declare function vanize<P = {}>(
+  Component: Component | ((props: P) => VNode),
+  props?: P
+): HTMLElement | HTMLElement[];

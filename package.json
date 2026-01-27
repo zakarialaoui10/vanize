@@ -1,6 +1,6 @@
 {
   "name": "vanize",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "turns foreign components into native VanJS components",
   "keywords": [
     "vanjs"
@@ -26,8 +26,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "dependencies": {
-    "ziko": "^0.57.1",
-    "zikofy": "^0.5.1"
+  "peerDependencies": {
+    "vanjs-core": "^1.6.0"
   }
 }

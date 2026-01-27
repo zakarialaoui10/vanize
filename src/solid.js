@@ -1,1 +1,16 @@
-export {domify as vanize} from 'zikofy/solid'
+import { render } from "solid-js/web";
+
+export function vanize(Component, props = {}) {
+  const container = document.createElement("div");
+
+  render(() => {
+    if (typeof Component === "function") {
+      return Component(props);
+    }
+    return Component;
+  }, container);
+
+  if(container.children.length === 1) return container.firstChild;
+  return [...container.children];
+
+}
